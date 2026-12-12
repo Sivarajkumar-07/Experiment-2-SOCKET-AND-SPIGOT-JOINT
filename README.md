@@ -1,4 +1,7 @@
 # Experiment-2-SOCKET-AND-SPIGOT-JOINT
+NAME:- V SIVARAJKUMAR
+
+REG NO:- 212224250016
 
 ## Aim
 To create a 3D assembly model of a Socket and Spigot Joint using Autodesk Fusion 360 by designing its individual components and assembling them to understand the connection between two co-axial rods.
